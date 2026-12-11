@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+docker
+GitPython
+python-dotenv
+huggingface_hub
+pydantic

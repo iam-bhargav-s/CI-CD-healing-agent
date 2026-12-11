@@ -1,0 +1,6 @@
+# Ignore secrets and virtual environment
+.env
+.env.*
+venv/
+__pycache__/
+*.pyc

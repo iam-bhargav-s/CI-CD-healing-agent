@@ -116,7 +116,3 @@ CI-CD-healing-agent/
 - Results depend on the target repository having a working test command.
 - The agent stops after the configured retry limit, even if tests still fail.
 
-
-## License
-
-Add your license here, for example MIT.
